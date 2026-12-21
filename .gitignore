@@ -48,3 +48,9 @@ coverage/
 
 archive/
 !.env.example
+
+# Local archives, state, and secrets
+*.backup.*
+*.db-wal
+*.db-shm
+*.sqlite3-journal
